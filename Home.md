@@ -24,3 +24,13 @@ Proiectul constă în obtinerea unei imagini cu valoare “artistica”, folosin
 - Am ajustat iteratiile si zoom-ul;
 
 _Limbaj de programare_: Python.
+
+### Document SDD
+
+
+### Minute
+
+
+
+### Grafic Gantt
+
