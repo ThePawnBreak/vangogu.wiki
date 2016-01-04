@@ -13,3 +13,19 @@
 ### Prezentare generală proiect
 
 Cerință: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-2
+
+Proiectul constă în obtinerea unei imagini cu valoare “artistica”, folosind doar generare procedurala, geometrie fractalica, si algoritmica simpla.
+
+### Detalii implementare
+
+_Limbaje de programare_: Python.
+
+### Document SDD
+
+
+### Minute
+
+
+
+### Grafic Gantt
+
