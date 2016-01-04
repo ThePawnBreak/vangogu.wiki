@@ -14,4 +14,5 @@
 Cerință: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-2
 
 Proiectul constă în obtinerea unei imagini cu valoare “artistica”, folosind doar generare procedurala, geometrie fractalica, si algoritmica simpla.
+
 *) Programul trebuie sa ruleze in 60 de secunde.
