@@ -17,8 +17,12 @@ Cerință: http://elf.cs.pub.ro/mps/wiki/proiect/proiect-2
 Proiectul constă în obtinerea unei imagini cu valoare “artistica”, folosind doar generare procedurala, geometrie fractalica, si algoritmica simpla.
 
 ### Detalii implementare
+- Am generat paleta de culori;
+- Am generat multimea Mandelbrot;
+- Am scris imaginea;
+- Am ajustat iteratiile si zoom-ul;
 
-_Limbaje de programare_: Python.
+_Limbaj de programare_: Python.
 
 ### Document SDD
 
