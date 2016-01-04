@@ -30,7 +30,7 @@ _Limbaj de programare_: Python.
 
 ### Minute
 
-https://drive.google.com/drive/folders/0B6Ga9yoddcm2MnllOWE3VExrdnc
+https://docs.google.com/document/d/1GEcnk7aRDBK3amh8-xix47NN228vg3Heo7-8eYwK_io/edit
 
 ### Grafic Gantt
 
