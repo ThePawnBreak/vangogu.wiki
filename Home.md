@@ -34,4 +34,4 @@ https://drive.google.com/drive/folders/0B6Ga9yoddcm2MnllOWE3VExrdnc
 
 ### Grafic Gantt
 
-https://drive.google.com/folderview?id=0B6Ga9yoddcm2MnllOWE3VExrdnc&usp=sharing_eid&ts=568ae1ff
+https://drive.google.com/file/d/0B4rMLMOsNLeMUjRhNjd6a3U3bzQ/view
