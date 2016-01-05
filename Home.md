@@ -26,7 +26,7 @@ Proiectul constă în obtinerea unei imagini cu valoare “artistica”, folosin
 _Limbaj de programare_: Python.
 
 ### Document SDD
-
+https://drive.google.com/folderview?id=0B5HyyVOFsTshdzBZVDUwOG9fZEk&usp=sharing
 
 ### Minute
 
